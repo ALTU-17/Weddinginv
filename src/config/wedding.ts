@@ -24,7 +24,7 @@ export const wedding = {
 
   events: [
     { title: "NIKAH CEREMONY", iso: "2026-12-27T19:30:00+05:30", time: "4:45 PM", venue: "After Namaz-e-Asar at Meraj Masjid, Nizamganj Colony", icon: "moon" },
-    { title: "WALIMA CELEBRATION", iso: "2026-12-21T20:00:00+05:30", time: "7:00 PM", venue: "Grand Imperial Garden", icon: "heart" },
+    // { title: "WALIMA CELEBRATION", iso: "2026-12-21T20:00:00+05:30", time: "7:00 PM", venue: "Grand Imperial Garden", icon: "heart" },
   ] as WeddingEvent[],
 
   venue: {
@@ -39,6 +39,7 @@ export const wedding = {
   audioUrl: "",
 
   text: {
+    
     gateInvite: "You are cordially invited to celebrate the wedding of",
     cardBlessing: "Together with the blessings of Allah and our beloved families",
     cardInvite: "We joyfully invite you to celebrate the wedding of",
