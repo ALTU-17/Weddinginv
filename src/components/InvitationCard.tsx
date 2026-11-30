@@ -16,9 +16,11 @@ export default function InvitationCard() {
         <p className="l2">{t.cardInvite}</p>
         <div className="role">{t.roleGroom}</div>
         <div className="name">{titleCase(wedding.groom)}</div>
+        {wedding.groomParents && <div className="parents">{wedding.groomParents}</div>}
         <div className="amp gold">&amp;</div>
         <div className="role">{t.roleBride}</div>
         <div className="name">{titleCase(wedding.bride)}</div>
+        {wedding.brideParents && <div className="parents">{wedding.brideParents}</div>}
         <Divider />
         <div className="journey">{t.journey}</div>
       </div>

@@ -1,6 +1,6 @@
 "use client";
 import { useMemo } from "react";
-import { Heart, Share2 } from "lucide-react";
+import { Globe, Heart, Phone, Share2 } from "lucide-react";
 import { wedding } from "@/config/wedding";
 import { titleCase } from "@/lib/format";
 import { nativeShare } from "@/lib/share";
@@ -33,8 +33,28 @@ export default function Closing() {
         <button className="btn" type="button" onClick={nativeShare}><Share2 />SHARE INVITATION</button>
         <button className="btn ghost" type="button" onClick={() => { fx.confetti(); fx.burst(window.innerWidth / 2, window.innerHeight * 0.6, 80, { speed: 6, lift: 2 }); }}><Heart />CELEBRATE AGAIN</button>
       </div>
-      <div className="foot">Developed by Altamash Shaikh</div>
-      <div className="foot1">mob no: 9766220055</div>
+      <div className="firm rv">
+        <span className="firm-badge"><img src={wedding.firm.logo} alt="Hardware Solutions logo" /></span>
+        <div className="firm-name">{wedding.firm.name}</div>
+        <div className="firm-addr">{wedding.firm.address}</div>
+        <a className="firm-tel" href={`tel:${wedding.firm.phone}`}>{wedding.firm.contact}</a>
+        <a className="firm-web" href={wedding.firm.websiteUrl} target="_blank" rel="noopener noreferrer">{wedding.firm.website}</a>
+      </div>
+      <div className="firm-sep" aria-hidden="true" />
+      <div className="dev rv">
+        <div className="dev-kicker">{wedding.credit.kicker}</div>
+        <div className="dev-line">
+          {wedding.credit.label} <span className="dev-name gold">{wedding.credit.name}</span>
+        </div>
+        <div className="dev-links">
+          <a className="dev-pill" href={wedding.credit.portfolio} target="_blank" rel="noopener noreferrer">
+            <Globe className="ico" aria-hidden="true" />{wedding.credit.portfolioLabel} <i className="dev-arrow" aria-hidden="true">↗</i>
+          </a>
+          <a className="dev-pill" href={`tel:${wedding.credit.phone}`}>
+            <Phone className="ico" aria-hidden="true" />{wedding.credit.phone}
+          </a>
+        </div>
+      </div>
     </section>
   );
 }

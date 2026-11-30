@@ -19,6 +19,14 @@ function EventCard({ e }: { e: (typeof wedding.events)[number] }) {
         <li><Clock className="ico" /><span>{e.time}</span></li>
         <li><MapPin className="ico" /><span>Venue: {e.venue}</span></li>
       </ul>
+      {e.dinner && (
+        <div className="dinner">
+          <span className="dinner-kicker">{e.dinner.kicker}</span>
+          <p className="dinner-line">{e.dinner.note} <b>{e.dinner.venue}</b></p>
+          <span className="dinner-compliment">{e.dinner.compliment}</span>
+          <p className="dinner-names">{e.dinner.names}<br />{e.dinner.closing}</p>
+        </div>
+      )}
     </article>
   );
 }
